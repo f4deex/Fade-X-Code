@@ -1,5 +1,23 @@
 # Changelog
 
+## 7.0.0
+- **New look.** A graphite base instead of pure black, so side panels and borders never vanish, with IBM Plex
+  Sans and Plex Mono built in. Every agent card carries its initials in the role's colour.
+- **Run strip.** The top of a task shows the steps, the milestones, one bar per review round (passed, failed,
+  deferred), tokens, time spent and any briefs waiting.
+- **Milestones.** Big plans are built and reviewed one milestone at a time.
+- **Parallel parts.** A large brief can be split into parts built at the same time on different accounts, then
+  merged; Rimuru builds the shared base first and resolves anything two parts both changed.
+- **Stall switch.** Two rounds with no fewer failures move the build to another tool at the highest effort.
+- **Undo this round.** A checkpoint is taken before every round, even without git.
+- **Resume.** A run stopped by closing the app picks up from the round it reached. One team per project at a time.
+- **Queue and keep improving.** Several briefs run one after another; optionally the team keeps improving
+  after the work passes, until there's nothing worth changing.
+- **Project memory.** `PROJECT.md` and `COMMANDS.md` are written after a run so the next task starts informed.
+- **Time budget, task size** and **effort per role** (research, plan and review default to high).
+- **Windows notifications** when a task finishes, a note when an agent is silent for 10 minutes, and
+  **Settings → Send diagnostics** for bug reports (API keys removed).
+
 ## 6.3.1
 - **You're never asked after the first talk.** Light asks for API keys, licences and the like up front. Anything you
   don't have is built ready for it (a setting or environment variable, a clear message in the app while it's

@@ -79,6 +79,11 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
+## IBM Plex
+
+The app includes the IBM Plex Sans and IBM Plex Mono fonts, © IBM Corp., licensed under the
+[SIL Open Font License 1.1](https://github.com/IBM/plex/blob/master/LICENSE.txt).
+
 ## Design references
 
 How Fade X Code drives `codex app-server` follows [T3 Code](https://github.com/pingdotgg/t3code) (MIT) and OpenAI's
