@@ -1,0 +1,9 @@
+# builds and downloads
+*.exe
+*.zip
+*.syso
+FadeXCode.exe.sha256
+# local
+.env
+.DS_Store
+Thumbs.db
