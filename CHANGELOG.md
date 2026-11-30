@@ -1,5 +1,12 @@
 # Changelog
 
+## 7.1.0
+- **Crew badges.** Every built-in role has its own armoured badge in its colour with a mark for its job: a speech
+  mark for Light Yagami, a scope for Nighteye, a compass needle for Erwin Smith, crossed blades for Sora, a hammer
+  for Rimuru and a magnifier for Lawliet. Your own roles show their initials in the same badge.
+- **Your own pictures.** In *Roles*, **Choose picture…** sets any role's picture (PNG, JPEG, GIF or WebP, up to
+  2 MB); it shows on the role's cards and in the team panel. **Use the badge** goes back.
+
 ## 7.0.0
 - **New look.** A graphite base instead of pure black, so side panels and borders never vanish, with IBM Plex
   Sans and Plex Mono built in. Every agent card carries its initials in the role's colour.

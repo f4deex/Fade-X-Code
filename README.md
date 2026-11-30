@@ -57,6 +57,7 @@ access and number of seats can all be changed in the app.
   optional keep-improving pass. A progress strip shows every round.
 - **Safe to leave running.** A checkpoint before every round with **Undo**, **Resume** after closing the app,
   and a Windows notification when it's done.
+- **Crew badges or your own pictures.** Each role has a badge for its job, or set any picture you like in *Roles*.
 - **Private.** Everything stays on your PC. API keys are stored encrypted for your Windows user.
 
 <p align="center"><img src="docs/screenshots/roles.png" alt="Roles page" width="820"></p>
