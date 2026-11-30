@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.3.1
+- **You're never asked after the first talk.** Light asks for API keys, licences and the like up front. Anything you
+  don't have is built ready for it (a setting or environment variable, a clear message in the app while it's
+  missing, tested with stand-ins), reviewers don't fail the work for it, and the final message plus
+  `.team/NEEDS-YOU.md` list what to plug in. The pause added in 6.3.0 is gone.
+
 ## 6.3.0
 - **Failures get a diagnosis before the next try.** When review fails or the builder is blocked, Nighteye reproduces
   each failure, finds the root cause and the best fix (remembering what was already tried), Erwin checks it and
