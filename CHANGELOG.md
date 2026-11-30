@@ -1,5 +1,16 @@
 # Changelog
 
+## 6.3.0
+- **Failures get a diagnosis before the next try.** When review fails or the builder is blocked, Nighteye reproduces
+  each failure, finds the root cause and the best fix (remembering what was already tried), Erwin checks it and
+  writes the fix plan, and only then does Rimuru build again.
+- **Things only you can provide pause the run once** (API keys, accounts, licences, servers, certificates,
+  administrator rights). Light lists exactly what's needed; reply and the team carries on from the next round.
+  Light also asks for these during the first talk.
+- **Reviewers really test:** they may build, run every test suite and create test data; with Edit or Full access
+  they may install and run the app too. The team panel shows each role's own access.
+- **The debate converges:** from round 3 only real blockers are raised, without growing the scope.
+
 ## 6.2.2
 - Fixed: 6.2.0 and 6.2.1 closed straight away, without a message, on PCs with tasks from older versions.
 - A problem at start-up now shows a message instead of closing silently, and a stuck copy of the app is detected.

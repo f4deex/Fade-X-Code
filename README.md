@@ -29,6 +29,10 @@ everything that matters once. Then the team takes it from there, without you, un
 | **Rimuru** | Builds the plan step by step and fixes the bugs. |
 | **Lawliet** | Strict, independent review. Runs every check. Passes only when nothing is left to change. |
 
+When something fails, nobody just tries again: **Nighteye** finds the root cause and the best fix, **Erwin** checks
+it and plans the fix, then **Rimuru** builds and **Lawliet** reviews again. Anything only you can provide (API keys,
+licences, servers, certificates) pauses the run once, with one clear message from Light.
+
 Small changes skip the team: Rimuru does them alone and one Lawliet checks them. Roles, their instructions,
 access and number of seats can all be changed in the app.
 
