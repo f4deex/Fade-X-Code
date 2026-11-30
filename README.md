@@ -53,6 +53,10 @@ access and number of seats can all be changed in the app.
 - **Code mode.** A built-in editor with explorer, search, git changes and commits, and *Ask AI* on any file.
 - **Usage page.** Tokens per day, model and account, and each account's session and weekly limits with reset times.
 - **Updates itself.** New versions install from this page's releases, in place, with nothing to re-download.
+- **Works through big jobs.** Milestones, parallel parts on separate accounts, a queue of briefs and an
+  optional keep-improving pass. A progress strip shows every round.
+- **Safe to leave running.** A checkpoint before every round with **Undo**, **Resume** after closing the app,
+  and a Windows notification when it's done.
 - **Private.** Everything stays on your PC. API keys are stored encrypted for your Windows user.
 
 <p align="center"><img src="docs/screenshots/roles.png" alt="Roles page" width="820"></p>
