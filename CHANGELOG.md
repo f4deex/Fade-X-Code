@@ -1,5 +1,9 @@
 # Changelog
 
+## 6.2.2
+- Fixed: 6.2.0 and 6.2.1 closed straight away, without a message, on PCs with tasks from older versions.
+- A problem at start-up now shows a message instead of closing silently, and a stuck copy of the app is detected.
+
 ## 6.2.1
 - Checks this repository for updates by itself; no setting needed on each PC.
 
